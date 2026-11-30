@@ -8,6 +8,29 @@ takes a couple of seconds and never pulls you out of your workout.
 
 **Try it:** [go-you.vercel.app](https://go-you.vercel.app)
 
+<table>
+  <tr>
+    <td width="33%"><img src="docs/screenshots/logger.png" alt="A workout in progress: bench press and barbell row sets, one marked Weight PR, with the reps and weight steppers and the Log set button"></td>
+    <td width="33%"><img src="docs/screenshots/rest.png" alt="The full-screen rest timer: the set just logged, a Weight PR of 2.5 kg heavier, a large 1:45 countdown and rest lengths from 1 to 3 minutes"></td>
+    <td width="33%"><img src="docs/screenshots/finish.png" alt="The finish report: time, sets, volume and PRs, the new best on bench press, and each exercise compared with last session"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Logging a set</sub></td>
+    <td align="center"><sub>Resting, with the PR you just set</sub></td>
+    <td align="center"><sub>The report before you save</sub></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/log.png" alt="The Log: a month strip of training and record days, then workouts by day with names like Evening push and their PR counts"></td>
+    <td><img src="docs/screenshots/stats.png" alt="Stats over three months: 12 of 16 lifts are stronger, then each lift's best, a sparkline and its change"></td>
+    <td><img src="docs/screenshots/lift.png" alt="The bench press page: heaviest set, estimated one-rep max and sessions, a chart of estimated one-rep max over a year, and the PR history"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Every workout, by day</sub></td>
+    <td align="center"><sub>Which lifts are getting stronger</sub></td>
+    <td align="center"><sub>One lift over a year</sub></td>
+  </tr>
+</table>
+
 ## The idea
 
 Most workout apps ask you to plan before you train. GO—YOU works the other way round: you just train, and it learns from what
